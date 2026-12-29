@@ -1,0 +1,15 @@
+.godot/
+.devkit/
+.work/
+release/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+export_credentials.cfg

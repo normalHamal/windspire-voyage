@@ -1,0 +1,47 @@
+; Windspire
+config_version=5
+
+[application]
+config/name="Windspire Voyage"
+config/name_localized={"en": "Windspire Voyage", "zh": "风栖遗境 · 巡剑篇"}
+config/version="3.0.0"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Windspire Voyage"
+config/icon="res://art/icon.svg"
+boot_splash/bg_color=Color(0.032,0.103,0.136,1)
+boot_splash/show_image=false
+run/max_fps=120
+
+[display]
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/size/resizable=true
+window/dpi/allow_hidpi=false
+window/vsync/vsync_mode=1
+window/size/initial_position_type=1
+
+[gui]
+theme/default_font_multichannel_signed_distance_field=false
+theme/default_font_generate_mipmaps=true
+
+[physics]
+common/physics_ticks_per_second=60
+common/max_physics_steps_per_frame=8
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+anti_aliasing/quality/msaa_3d=1
+lights_and_shadows/directional_shadow/size=3072
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=1
+environment/defaults/default_clear_color=Color(0.125,0.372,0.47,1)
+textures/default_filters/anisotropic_filtering_level=2
+
+[audio]
+driver/output_latency=22

@@ -1,0 +1,41 @@
+shader_type spatial;
+uniform sampler2D patina_diff : source_color,filter_linear_mipmap_anisotropic,repeat_enable;
+uniform sampler2D patina_arm : filter_linear_mipmap,repeat_enable;
+uniform sampler2D patina_nor : hint_normal,filter_linear_mipmap,repeat_enable;
+uniform vec4 bronze:source_color=vec4(.824,.483,.192,1.);
+uniform vec4 highlight:source_color=vec4(.997,.784,.393,1.);
+uniform vec4 greenstone:source_color=vec4(.208,.363,.31,1.);
+uniform vec4 soot:source_color=vec4(.22,.163,.112,1.);
+uniform vec4 fire:source_color=vec4(1.,.777,.379,1.);
+uniform float strike=.0;
+void fragment(){
+ vec2 p=UV-.5;
+ float radius=length(p);
+ vec2 axis=p/max(radius,.001);
+ float exposed=COLOR.g;
+ float valley=1.-COLOR.r;
+ vec2 weather_uv=UV*1.348;
+ vec3 lichen=texture(patina_diff,weather_uv).rgb;
+ vec3 grit=texture(patina_arm,weather_uv).rgb;
+ vec3 macro=texture(patina_diff,weather_uv*.423+.326).rgb;
+ vec3 fine=texture(patina_nor,weather_uv).rgb;
+ float v=dot(lichen,vec3(.29,.41,.3));
+ float dirt=clamp(grit.g*.498+.142*grit.r+v*.571+.272*macro.r+valley*.48-exposed*.164,.0,1.);
+ // Hammer checks and concentric lathe rings on the sounding board.
+ float pulse=sin(radius*1797.+grit.b*.142);
+ float aa=1.-smoothstep(.0001,.0033,fwidth(radius));
+ float ridges=pulse*aa;
+ float burnt=smoothstep(.446,.779,dirt);
+ float verdigris=smoothstep(.682,.871,dirt);
+ vec3 base=mix(bronze.rgb,highlight.rgb,clamp(exposed*exposed-valley,.0,1.));
+ base=mix(base,soot.rgb,.816*burnt);
+ base=mix(base,greenstone.rgb,verdigris);
+ ALBEDO=base*COLOR.r*mix(.797,1.073,grit.r)*(.969+ridges*.029)*(.839+v*.782);
+ ROUGHNESS=clamp(.322+.371*burnt+.171*grit.g-.148*exposed+.032*ridges,.174,.814);
+ METALLIC=.977-burnt*.42;
+ SPECULAR=.477;
+ AO=COLOR.r*grit.r;
+ NORMAL_MAP=vec3(fine.rg+axis*.092*ridges,fine.b);
+ NORMAL_MAP_DEPTH=.193+.22*burnt;
+ EMISSION=.033*base*exposed+strike*fire.rgb*mix(.354,1.,exposed);
+}

@@ -1,0 +1,868 @@
+{
+  "title": "风栖遗境 · 七钟回信 · 巡剑篇",
+  "hardware": "MacBook Air (M1, 8GB)",
+  "system": "macOS 14.5",
+  "version": "Godot 4.8 stable 6b1d9928d",
+  "release": true,
+  "renderer": "gl_compatibility",
+  "mode": "Apple Silicon release template and game pack before gallery, vessel and outfit updates",
+  "notes": [
+    "One shared simulation at 60 Hz. Each seat is checked for active rendering throughout every sample.",
+    "First two independent comparison runs use a physical 1280 by 720 window. Later trials requesting 1920 by 1080 were capped by the host to 1440 by 847.",
+    "Stall records contain physics tick, elapsed frame time, physics script time and scene update script time in milliseconds. The final two timings exclude GPU rendering."
+  ],
+  "runs": [
+    {
+      "name": "releaseA",
+      "arguments": "--no-focus --disable-vsync --audio-driver Dummy --resolution 1280x720 -- --voyage-profile --voyage-seconds=6 --voyage-stalls",
+      "results": [
+        {
+          "active": true,
+          "fps": 74.3,
+          "frames": 446,
+          "joints": true,
+          "min_batches": [
+            507
+          ],
+          "p50_ms": 13,
+          "p95_ms": 14.7,
+          "physics": 360,
+          "primitives": [
+            903837
+          ],
+          "quality": 1,
+          "seats": 1,
+          "seconds": 6.006,
+          "viewports": [
+            "(1280, 720)"
+          ],
+          "window": "(1280, 720)",
+          "stalls": [
+            [
+              46,
+              129.218,
+              1.686,
+              1.965
+            ]
+          ]
+        },
+        {
+          "active": true,
+          "fps": 49.2,
+          "frames": 296,
+          "joints": true,
+          "min_batches": [
+            436,
+            280
+          ],
+          "p50_ms": 17.5,
+          "p95_ms": 19.9,
+          "physics": 359,
+          "primitives": [
+            776518,
+            511125
+          ],
+          "quality": 1,
+          "seats": 2,
+          "seconds": 6.013,
+          "viewports": [
+            "(639, 720)",
+            "(639, 720)"
+          ],
+          "window": "(1280, 720)",
+          "stalls": [
+            [
+              47,
+              131.24,
+              2.326,
+              1.491
+            ],
+            [
+              55,
+              128.648,
+              2.613,
+              1.376
+            ],
+            [
+              89,
+              135.924,
+              2.788,
+              1.767
+            ],
+            [
+              97,
+              137.339,
+              2.719,
+              1.339
+            ],
+            [
+              240,
+              86.86,
+              1.788,
+              1.004
+            ],
+            [
+              347,
+              167.026,
+              2.79,
+              0.914
+            ],
+            [
+              360,
+              77.718,
+              1.133,
+              0.994
+            ]
+          ]
+        },
+        {
+          "active": true,
+          "fps": 56.1,
+          "frames": 337,
+          "joints": true,
+          "min_batches": [
+            417,
+            249,
+            255
+          ],
+          "p50_ms": 16.2,
+          "p95_ms": 21.6,
+          "physics": 359,
+          "primitives": [
+            717950,
+            534728,
+            539205
+          ],
+          "quality": 1,
+          "seats": 3,
+          "seconds": 6.004,
+          "viewports": [
+            "(639, 359)",
+            "(639, 359)",
+            "(1280, 359)"
+          ],
+          "window": "(1280, 720)",
+          "stalls": [
+            [
+              46,
+              128.526,
+              2.963,
+              1.808
+            ],
+            [
+              89,
+              127.765,
+              3.442,
+              1.495
+            ],
+            [
+              238,
+              61.237,
+              1.513,
+              1.395
+            ],
+            [
+              346,
+              134.462,
+              3.373,
+              1.215
+            ]
+          ]
+        },
+        {
+          "active": true,
+          "fps": 50,
+          "frames": 300,
+          "joints": true,
+          "min_batches": [
+            419,
+            316,
+            223,
+            152
+          ],
+          "p50_ms": 18.5,
+          "p95_ms": 24.4,
+          "physics": 360,
+          "primitives": [
+            718108,
+            661245,
+            493466,
+            363594
+          ],
+          "quality": 1,
+          "seats": 4,
+          "seconds": 6.004,
+          "viewports": [
+            "(639, 359)",
+            "(639, 359)",
+            "(639, 359)",
+            "(639, 359)"
+          ],
+          "window": "(1280, 720)",
+          "stalls": [
+            [
+              48,
+              134.464,
+              3.908,
+              1.906
+            ],
+            [
+              90,
+              134.499,
+              4.648,
+              1.664
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "native4",
+      "arguments": "--no-focus --disable-vsync --audio-driver Dummy --resolution 1280x720 -- --voyage-profile --voyage-seconds=6 --voyage-seats=4 --voyage-native-skin --voyage-stalls",
+      "results": [
+        {
+          "active": true,
+          "fps": 18.3,
+          "frames": 110,
+          "joints": false,
+          "min_batches": [
+            418,
+            316,
+            223,
+            156
+          ],
+          "p50_ms": 53.6,
+          "p95_ms": 63.7,
+          "physics": 361,
+          "primitives": [
+            726226,
+            658050,
+            492921,
+            363577
+          ],
+          "quality": 1,
+          "seats": 4,
+          "seconds": 6.026,
+          "viewports": [
+            "(639, 359)",
+            "(639, 359)",
+            "(639, 359)",
+            "(639, 359)"
+          ],
+          "window": "(1280, 720)",
+          "stalls": [
+            [
+              100,
+              170.274,
+              4.421,
+              1.596
+            ],
+            [
+              105,
+              60.814,
+              3.046,
+              1.427
+            ],
+            [
+              126,
+              61.697,
+              1.862,
+              1.318
+            ],
+            [
+              146,
+              61.596,
+              2.413,
+              1.56
+            ],
+            [
+              223,
+              59.356,
+              1.75,
+              1.792
+            ],
+            [
+              236,
+              60.594,
+              2.402,
+              1.514
+            ],
+            [
+              243,
+              72.499,
+              2.159,
+              1.229
+            ],
+            [
+              246,
+              58.933,
+              1.595,
+              1.41
+            ],
+            [
+              293,
+              60.127,
+              1.822,
+              1.295
+            ],
+            [
+              320,
+              60.077,
+              1.65,
+              1.594
+            ],
+            [
+              348,
+              95.367,
+              2.74,
+              1.423
+            ],
+            [
+              352,
+              58.654,
+              2.361,
+              1.464
+            ],
+            [
+              359,
+              63.726,
+              1.771,
+              1.311
+            ],
+            [
+              367,
+              75.015,
+              2.318,
+              1.314
+            ],
+            [
+              388,
+              59.096,
+              1.696,
+              1.532
+            ],
+            [
+              398,
+              59.214,
+              1.704,
+              1.511
+            ],
+            [
+              407,
+              59.716,
+              1.792,
+              1.346
+            ],
+            [
+              426,
+              64.354,
+              1.783,
+              1.541
+            ],
+            [
+              446,
+              59.07,
+              2.168,
+              1.284
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "full1",
+      "arguments": "--no-focus --disable-vsync --audio-driver Dummy --resolution 1280x720 -- --voyage-profile --voyage-seconds=6 --voyage-seats=1 --voyage-quality=2 --voyage-stalls",
+      "results": [
+        {
+          "active": true,
+          "fps": 40.5,
+          "frames": 244,
+          "joints": false,
+          "min_batches": [
+            686
+          ],
+          "p50_ms": 24.2,
+          "p95_ms": 27.8,
+          "physics": 362,
+          "primitives": [
+            1079477
+          ],
+          "quality": 2,
+          "seats": 1,
+          "seconds": 6.018,
+          "viewports": [
+            "(1280, 720)"
+          ],
+          "window": "(1280, 720)",
+          "stalls": [
+            [
+              177,
+              63.977,
+              3.21,
+              0.627
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "speed4",
+      "arguments": "--no-focus --disable-vsync --audio-driver Dummy --resolution 1280x720 -- --voyage-profile --voyage-seconds=6 --voyage-seats=4 --voyage-quality=0 --voyage-stalls",
+      "results": [
+        {
+          "active": true,
+          "fps": 51.2,
+          "frames": 308,
+          "joints": true,
+          "min_batches": [
+            367,
+            290,
+            202,
+            137
+          ],
+          "p50_ms": 17.7,
+          "p95_ms": 22.4,
+          "physics": 359,
+          "primitives": [
+            647236,
+            637438,
+            484439,
+            354389
+          ],
+          "quality": 0,
+          "seats": 4,
+          "seconds": 6.012,
+          "viewports": [
+            "(573, 322)",
+            "(573, 322)",
+            "(573, 322)",
+            "(573, 322)"
+          ],
+          "window": "(1280, 720)",
+          "stalls": [
+            [
+              47,
+              131.362,
+              3.834,
+              1.897
+            ],
+            [
+              55,
+              133.782,
+              4.367,
+              1.898
+            ],
+            [
+              89,
+              132.054,
+              4.566,
+              2.267
+            ],
+            [
+              97,
+              143.01,
+              4.552,
+              1.776
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "releaseB",
+      "arguments": "--no-focus --disable-vsync --audio-driver Dummy --resolution 1280x720 -- --voyage-profile --voyage-seconds=6 --voyage-stalls",
+      "results": [
+        {
+          "active": true,
+          "fps": 74.1,
+          "frames": 445,
+          "joints": true,
+          "min_batches": [
+            509
+          ],
+          "p50_ms": 13,
+          "p95_ms": 14.8,
+          "physics": 360,
+          "primitives": [
+            903801
+          ],
+          "quality": 1,
+          "seats": 1,
+          "seconds": 6.008,
+          "viewports": [
+            "(1280, 720)"
+          ],
+          "window": "(1280, 720)",
+          "stalls": [
+            [
+              47,
+              138.162,
+              1.974,
+              1.244
+            ]
+          ]
+        },
+        {
+          "active": true,
+          "fps": 50.4,
+          "frames": 303,
+          "joints": true,
+          "min_batches": [
+            437,
+            280
+          ],
+          "p50_ms": 17.6,
+          "p95_ms": 20,
+          "physics": 358,
+          "primitives": [
+            776197,
+            511590
+          ],
+          "quality": 1,
+          "seats": 2,
+          "seconds": 6.007,
+          "viewports": [
+            "(639, 720)",
+            "(639, 720)"
+          ],
+          "window": "(1280, 720)",
+          "stalls": [
+            [
+              47,
+              135.366,
+              2.56,
+              1.573
+            ],
+            [
+              55,
+              165.414,
+              2.628,
+              1.483
+            ],
+            [
+              88,
+              134.902,
+              2.579,
+              1.769
+            ],
+            [
+              96,
+              136.888,
+              2.832,
+              1.334
+            ],
+            [
+              342,
+              59.452,
+              1.023,
+              0.911
+            ]
+          ]
+        },
+        {
+          "active": true,
+          "fps": 58.6,
+          "frames": 352,
+          "joints": true,
+          "min_batches": [
+            417,
+            249,
+            255
+          ],
+          "p50_ms": 16,
+          "p95_ms": 20.6,
+          "physics": 361,
+          "primitives": [
+            717964,
+            535543,
+            539167
+          ],
+          "quality": 1,
+          "seats": 3,
+          "seconds": 6.006,
+          "viewports": [
+            "(639, 359)",
+            "(639, 359)",
+            "(1280, 359)"
+          ],
+          "window": "(1280, 720)",
+          "stalls": [
+            [
+              47,
+              128.768,
+              3.387,
+              1.888
+            ],
+            [
+              88,
+              128.906,
+              3.576,
+              1.536
+            ]
+          ]
+        },
+        {
+          "active": true,
+          "fps": 49.6,
+          "frames": 298,
+          "joints": true,
+          "min_batches": [
+            419,
+            316,
+            223,
+            152
+          ],
+          "p50_ms": 18.9,
+          "p95_ms": 24.4,
+          "physics": 361,
+          "primitives": [
+            718042,
+            660563,
+            493494,
+            362671
+          ],
+          "quality": 1,
+          "seats": 4,
+          "seconds": 6.009,
+          "viewports": [
+            "(639, 359)",
+            "(639, 359)",
+            "(639, 359)",
+            "(639, 359)"
+          ],
+          "window": "(1280, 720)",
+          "stalls": [
+            [
+              48,
+              132.959,
+              4.437,
+              1.937
+            ],
+            [
+              90,
+              132.497,
+              4.679,
+              1.632
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "balanced1080",
+      "arguments": "--no-focus --disable-vsync --audio-driver Dummy --resolution 1920x1080 -- --voyage-profile --voyage-seconds=6 --voyage-stalls",
+      "results": [
+        {
+          "active": true,
+          "fps": 67.3,
+          "frames": 404,
+          "joints": true,
+          "min_batches": [
+            495
+          ],
+          "p50_ms": 14.2,
+          "p95_ms": 15.9,
+          "physics": 360,
+          "primitives": [
+            895313
+          ],
+          "quality": 1,
+          "seats": 1,
+          "seconds": 6.005,
+          "viewports": [
+            "(1440, 847)"
+          ],
+          "window": "(1440, 847)",
+          "stalls": [
+            [
+              47,
+              140.395,
+              2.071,
+              1.394
+            ]
+          ]
+        },
+        {
+          "active": true,
+          "fps": 47.3,
+          "frames": 284,
+          "joints": true,
+          "min_batches": [
+            433,
+            280
+          ],
+          "p50_ms": 19,
+          "p95_ms": 21.4,
+          "physics": 359,
+          "primitives": [
+            775934,
+            515777
+          ],
+          "quality": 1,
+          "seats": 2,
+          "seconds": 6.006,
+          "viewports": [
+            "(719, 847)",
+            "(719, 847)"
+          ],
+          "window": "(1440, 847)",
+          "stalls": [
+            [
+              47,
+              132.233,
+              2.449,
+              1.588
+            ],
+            [
+              55,
+              128.165,
+              2.609,
+              1.405
+            ],
+            [
+              88,
+              134.888,
+              2.59,
+              1.868
+            ],
+            [
+              96,
+              139.514,
+              2.881,
+              1.337
+            ],
+            [
+              342,
+              60.874,
+              1.006,
+              1.078
+            ]
+          ]
+        },
+        {
+          "active": true,
+          "fps": 56.6,
+          "frames": 340,
+          "joints": true,
+          "min_batches": [
+            412,
+            246,
+            254
+          ],
+          "p50_ms": 16.6,
+          "p95_ms": 20.4,
+          "physics": 361,
+          "primitives": [
+            728975,
+            536864,
+            546359
+          ],
+          "quality": 1,
+          "seats": 3,
+          "seconds": 6.007,
+          "viewports": [
+            "(719, 422)",
+            "(719, 422)",
+            "(1440, 422)"
+          ],
+          "window": "(1440, 847)",
+          "stalls": [
+            [
+              46,
+              129.708,
+              2.979,
+              1.727
+            ],
+            [
+              89,
+              130.692,
+              3.485,
+              1.513
+            ]
+          ]
+        },
+        {
+          "active": true,
+          "fps": 48.8,
+          "frames": 293,
+          "joints": true,
+          "min_batches": [
+            414,
+            315,
+            223,
+            151
+          ],
+          "p50_ms": 19.4,
+          "p95_ms": 22.8,
+          "physics": 361,
+          "primitives": [
+            729274,
+            662729,
+            497449,
+            361867
+          ],
+          "quality": 1,
+          "seats": 4,
+          "seconds": 6.007,
+          "viewports": [
+            "(719, 422)",
+            "(719, 422)",
+            "(719, 422)",
+            "(719, 422)"
+          ],
+          "window": "(1440, 847)",
+          "stalls": [
+            [
+              48,
+              137.93,
+              4.572,
+              2.039
+            ],
+            [
+              90,
+              134.654,
+              4.571,
+              1.88
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "full1080",
+      "arguments": "--no-focus --disable-vsync --audio-driver Dummy --resolution 1920x1080 -- --voyage-profile --voyage-seconds=6 --voyage-stalls --voyage-quality=2 --voyage-seats=1",
+      "results": [
+        {
+          "active": true,
+          "fps": 38.8,
+          "frames": 233,
+          "joints": false,
+          "min_batches": [
+            672
+          ],
+          "p50_ms": 25.3,
+          "p95_ms": 29.7,
+          "physics": 360,
+          "primitives": [
+            1065898
+          ],
+          "quality": 2,
+          "seats": 1,
+          "seconds": 6.012,
+          "viewports": [
+            "(1440, 847)"
+          ],
+          "window": "(1440, 847)",
+          "stalls": [
+            [
+              232,
+              63.972,
+              2.262,
+              0.603
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

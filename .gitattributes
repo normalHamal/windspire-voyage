@@ -1,0 +1,10 @@
+# Preserve the bytes checked by SHA256SUMS, including shell script line endings.
+* -text
+*.glb binary
+*.ogg binary
+*.bin binary
+*.res binary
+*.png binary
+*.jpg binary
+*.ttf binary
+*.hdr binary

@@ -1,0 +1,231 @@
+{
+  "release": "3.0.0",
+  "template": "macOS Apple Silicon",
+  "machine": "M1 · 8GB",
+  "device": {
+    "adapter": "Apple M1",
+    "release": true,
+    "renderer": "gl_compatibility",
+    "system": "macOS",
+    "version": "4.8-stable (official)"
+  },
+  "driver": "Dummy audio, VSync off. Simulated local players.",
+  "runs": [
+    [
+      {
+        "active": true,
+        "fps": 57.5,
+        "frames": 230,
+        "joints": true,
+        "min_batches": [
+          518
+        ],
+        "p50_ms": 16.7,
+        "p95_ms": 19.9,
+        "physics": 240,
+        "primitives": [
+          1283230
+        ],
+        "quality": 1,
+        "seats": 1,
+        "seconds": 4.003,
+        "viewports": [
+          "(1280, 720)"
+        ],
+        "window": "(1280, 720)"
+      },
+      {
+        "active": true,
+        "fps": 32.4,
+        "frames": 130,
+        "joints": true,
+        "min_batches": [
+          452,
+          311
+        ],
+        "p50_ms": 22.3,
+        "p95_ms": 33.8,
+        "physics": 211,
+        "primitives": [
+          1094967,
+          755420
+        ],
+        "quality": 1,
+        "seats": 2,
+        "seconds": 4.006,
+        "viewports": [
+          "(639, 720)",
+          "(639, 720)"
+        ],
+        "window": "(1280, 720)"
+      },
+      {
+        "active": true,
+        "fps": 41.8,
+        "frames": 173,
+        "joints": true,
+        "min_batches": [
+          418,
+          269,
+          277
+        ],
+        "p50_ms": 19.7,
+        "p95_ms": 33.4,
+        "physics": 235,
+        "primitives": [
+          1047702,
+          787081,
+          735308
+        ],
+        "quality": 1,
+        "seats": 3,
+        "seconds": 4.136,
+        "viewports": [
+          "(639, 359)",
+          "(639, 359)",
+          "(1280, 359)"
+        ],
+        "window": "(1280, 720)"
+      },
+      {
+        "active": true,
+        "fps": 40.4,
+        "frames": 162,
+        "joints": true,
+        "min_batches": [
+          420,
+          342,
+          241,
+          169
+        ],
+        "p50_ms": 21.9,
+        "p95_ms": 33.9,
+        "physics": 240,
+        "primitives": [
+          1044957,
+          917163,
+          684410,
+          548644
+        ],
+        "quality": 1,
+        "seats": 4,
+        "seconds": 4.015,
+        "viewports": [
+          "(639, 359)",
+          "(639, 359)",
+          "(639, 359)",
+          "(639, 359)"
+        ],
+        "window": "(1280, 720)"
+      }
+    ],
+    [
+      {
+        "active": true,
+        "fps": 58.8,
+        "frames": 353,
+        "joints": true,
+        "min_batches": [
+          518
+        ],
+        "p50_ms": 15.9,
+        "p95_ms": 18.7,
+        "physics": 356,
+        "primitives": [
+          1283685
+        ],
+        "quality": 1,
+        "seats": 1,
+        "seconds": 6.007,
+        "viewports": [
+          "(1280, 720)"
+        ],
+        "window": "(1280, 720)"
+      },
+      {
+        "active": true,
+        "fps": 42.1,
+        "frames": 253,
+        "joints": true,
+        "min_batches": [
+          446,
+          308
+        ],
+        "p50_ms": 20.0,
+        "p95_ms": 30.4,
+        "physics": 353,
+        "primitives": [
+          1096501,
+          755733
+        ],
+        "quality": 1,
+        "seats": 2,
+        "seconds": 6.003,
+        "viewports": [
+          "(639, 720)",
+          "(639, 720)"
+        ],
+        "window": "(1280, 720)"
+      },
+      {
+        "active": true,
+        "fps": 49.7,
+        "frames": 299,
+        "joints": true,
+        "min_batches": [
+          418,
+          269,
+          276
+        ],
+        "p50_ms": 17.5,
+        "p95_ms": 26.4,
+        "physics": 353,
+        "primitives": [
+          1047382,
+          785556,
+          737226
+        ],
+        "quality": 1,
+        "seats": 3,
+        "seconds": 6.019,
+        "viewports": [
+          "(639, 359)",
+          "(639, 359)",
+          "(1280, 359)"
+        ],
+        "window": "(1280, 720)"
+      },
+      {
+        "active": true,
+        "fps": 43.3,
+        "frames": 260,
+        "joints": true,
+        "min_batches": [
+          420,
+          342,
+          241,
+          160
+        ],
+        "p50_ms": 21.4,
+        "p95_ms": 27.9,
+        "physics": 360,
+        "primitives": [
+          1047925,
+          919730,
+          685070,
+          553035
+        ],
+        "quality": 1,
+        "seats": 4,
+        "seconds": 6.003,
+        "viewports": [
+          "(639, 359)",
+          "(639, 359)",
+          "(639, 359)",
+          "(639, 359)"
+        ],
+        "window": "(1280, 720)"
+      }
+    ]
+  ]
+}

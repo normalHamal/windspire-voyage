@@ -1,0 +1,68 @@
+岑渡 · 归汀巡剑   /   CEN DU   •   WINDSPIRE
+
+角色的服装与装备、几何细节、配色、发型、面部调整、动作编排、灯光与试剑场为《风栖遗境》项目制作。
+七地的故事、角色外观、武器、驿物、城堡、建筑、地表、战斗和造境系统在本项目内设计与制作。人物使用了下列基础数据，部分自然物使用扫描几何与表面。人物设定与肤色参考由 OpenAI 内置图像生成功能创作。原始参考图和提示词随完整制作包的 atelier/reference 提供，实际画面通过三维网格、骨骼、材质、镜头和灯光渲染。
+配乐、环境声、风声、足音、挥击和碰撞音使用 OpenAI Sound 生成的原创素材，在游戏内按环境与动作事件编排混音。
+
+人物基础数据
+MakeHuman Community / MPFB 2  •  CC0 1.0 Universal
+头部与手套使用基础网格的局部拓扑及形态数据，初始关节和部分权重参考 game_engine 骨架。角色经过定制、重新着装与绑定。没有使用 MPFB 插件程序代码。
+https://github.com/makehumancommunity/mpfb2/tree/30c159e4632ce72a6c0c6ec9650987cf432608cc
+https://github.com/makehumancommunity/mpfb2/blob/30c159e4632ce72a6c0c6ec9650987cf432608cc/LICENSE.md
+https://static.makehumancommunity.org/mpfb/faq/can_i_sell_models.html
+
+肤色底图
+MakeHuman system assets  •  CC0 1.0 Universal
+skins/young_asian_male/young_lightskinned_male_diffuse3.png
+本地制作工程命名为 Skin.png。面部加入分区色调与微表面细节，交换格式使用重新烘焙的面部贴图。
+https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip
+Copyright (C) 2020 Data Collection AB, Joel Palmius, Jonas Hauquier
+https://creativecommons.org/publicdomain/zero/1.0/
+
+自然物与环境纹理
+Poly Haven  •  CC0 1.0 Universal
+https://polyhaven.com/license
+Rock Moss Set 01   /   Kless Gyzen
+https://polyhaven.com/a/rock_moss_set_01
+Tree Stump 01   /   Rob Tuytel
+https://polyhaven.com/a/tree_stump_01
+Fern 02   /   Rob Tuytel、Rico Cilliers
+https://polyhaven.com/a/fern_02
+Mossy Forest   /   Greg Zaal
+https://polyhaven.com/a/mossy_forest
+Pine Tree 01   /   Rob Tuytel、Rico Cilliers
+https://polyhaven.com/a/pine_tree_01
+Fir Tree 01   /   Rob Tuytel、Rico Cilliers
+https://polyhaven.com/a/fir_tree_01
+Jacaranda Tree   /   Rico Cilliers、Rob Tuytel
+https://polyhaven.com/a/jacaranda_tree
+Island Tree 02   /   Rob Tuytel、Rico Cilliers
+https://polyhaven.com/a/island_tree_02
+Japanese Cedar Bark   /   Charlotte Baglioni
+https://polyhaven.com/a/japanese_cedar_bark
+Forest Ground 04   /   Rob Tuytel、Rico Cilliers
+https://polyhaven.com/a/forest_ground_04
+Grass Path 3   /   Rob Tuytel
+https://polyhaven.com/a/grass_path_3
+Dark Rock   /   Amal Kumar
+https://polyhaven.com/a/dark_rock
+Lichen Rock   /   Rico Cilliers
+https://polyhaven.com/a/lichen_rock
+Monastery Stone Floor   /   Amal Kumar
+https://polyhaven.com/a/monastery_stone_floor
+Mossy Cobblestone   /   Sơn Nguyễn
+https://polyhaven.com/a/mossy_cobblestone
+Mossy Sandstone   /   Dimitrios Savva
+https://polyhaven.com/a/mossy_sandstone
+Old Stone Wall 02   /   Charlotte Baglioni
+https://polyhaven.com/a/old_stone_wall_02
+Dark Wooden Planks   /   Amal Kumar
+https://polyhaven.com/a/dark_wooden_planks
+Clay Roof Tiles 02   /   Amal Kumar
+https://polyhaven.com/a/clay_roof_tiles_02
+
+排版与工具
+CenDu Sans 和 Wind SC 是 Noto Sans SC 的字形子集。原字体与子集均适用 SIL Open Font License 1.1，许可见 OFL.txt。
+https://github.com/google/fonts/tree/main/ofl/notosanssc
+角色和世界制作使用 Blender 4.5 LTS。演武场和巡剑篇使用 Godot 4.8，成片编码使用 FFmpeg。随游戏分发的引擎及其第三方组件说明见 NOTICE.txt。离线浏览器作品采用 Three.js，MIT 许可随相应 HTML 文件附送。
+
